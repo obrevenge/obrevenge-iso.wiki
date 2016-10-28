@@ -2,4 +2,14 @@ There are three options for managing software in OBRevenge OS. The first option 
 
 OBRevenge Software Installation Tool
 
-This tool is 
+This tool is primarily designed for use after a fresh install. There are only a few applications available in the categories of Internet, Media, and Office. These applications can be quickly checked for installation and then installed by clicking on button. For instructions on using this tool, see the Quick Start Guide in this wiki. 
+
+Pamac
+
+Pamac is a software management tool, first designed by the Manjaro team. This tool allows you to search for software to install by package name, as well as browse software by category and repository. Simply check on the software that you would like to install, click install, and select commit changes. The same method can be used to uninstall software by clicking on an installed application, selecting remove, and selecting commit changes. There are many available preferences in Pamac which can be accessed by clicking on the icon in the title bar and selecting preferences. One of these preference is Arch User Repository support, which will be discussed in another section of this wiki. 
+
+Pacman
+
+The final method of software management is through the command line. OBRevenge uses the Arch Linux package manager pacman. The other tools on this page are simply graphical front ends for pacman, as pacman is how all software management is achieved on this system. To install a package using pacman, use the following command where "package name" is the name of the software package that you want to install without the quotes.
+
+sudo pacman -S "package name"
