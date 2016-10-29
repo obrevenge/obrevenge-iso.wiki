@@ -8,7 +8,7 @@ Pamac
 
 Pamac is a software management tool, first designed by the Manjaro team. It can be launched by selecting "software manager" from the menu or from the control panel. This tool allows you to search for software to install by package name, as well as browse software by category and repository. Simply check on the software that you would like to install, click install, and select commit changes. The same method can be used to uninstall software by clicking on an installed application, selecting remove, and selecting commit changes. There are many available preferences in Pamac which can be accessed by clicking on the icon in the title bar and selecting preferences. One of these preference is Arch User Repository support, which will be discussed in another section of this wiki. 
 
-P also has a software update application. It can be launched by selecting update manager from the menu or from the control panel. This application will refresh the software sources and then ask you if you want to apply updates. To apply updates select "apply" and the application will install all available updates to your system.
+Pamac also has a software update application. It can be launched by selecting update manager from the menu or from the control panel. This application will refresh the software sources and then ask you if you want to apply updates. To apply updates select "apply" and the application will install all available updates to your system.
 
 Pacman
 
