@@ -2,7 +2,7 @@ There are three options for managing software in OBRevenge OS. The first option 
 
 OBRevenge Software Installation Tool
 
-This tool is primarily designed for use after a fresh install. There are only a few applications available in the categories of Internet, Media, and Office. These applications can be quickly checked for installation and then installed by clicking on button. For instructions on using this tool, see the Quick Start Guide in this wiki. 
+This tool is primarily designed for use after a fresh install. There are only a few applications available in the categories of Internet, Media, and Office. These applications can be quickly checked for installation and then installed by clicking on the "install with one click" button. For instructions on using this tool, see the Quick Start Guide in this wiki. 
 
 Pamac
 
