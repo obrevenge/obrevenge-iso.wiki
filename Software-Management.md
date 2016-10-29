@@ -12,7 +12,7 @@ Pamac also has a software update application. It can be launched by selecting up
 
 Pacman
 
-The final method of software management is through the command line. OBRevenge uses the Arch Linux package manager pacman. The other tools on this page are simply graphical front ends for pacman, as pacman is how all software management is achieved on this system. To install a package using pacman, use the following command where "package name" is the name of the software package that you want to install without the quotes.
+The final method of software management is through the command line. OBRevenge uses the Arch Linux package manager pacman. The other tools on this page are simply graphical front ends for pacman, as pacman is how almost all software management is achieved on this system. To install a package using pacman, use the following command where "package name" is the name of the software package that you want to install without the quotes.
 
 sudo pacman -S "package name"
 
