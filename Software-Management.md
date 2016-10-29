@@ -26,7 +26,7 @@ sudo pacman -Syy
 
 To perform a full system update, type:
 
-sudo pacman -Syy
+sudo pacman -Syyu
 
 For a more complete list of available commands for pacman see the Arch Wiki at:
 https://wiki.archlinux.org/index.php/pacman
