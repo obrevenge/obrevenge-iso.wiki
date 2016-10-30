@@ -10,7 +10,7 @@ UPDATE
 
 First, always update the system. This is easily accomplished by selecting the "Update System" button on the welcome screen. Make sure you are connected to the internet before trying to update! It is also easily accomplished through the terminal by running:
 
-sudo pacman -Syyu
+          sudo pacman -Syyu
 
 SOFTWARE TOOL
 
