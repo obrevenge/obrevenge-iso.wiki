@@ -4,27 +4,27 @@ First, boot into OBRevenge OS and make sure that you are connected to the intern
 
 Second, open a terminal. You will need to know what partition the other system is installed on. For example, if Ubuntu is installed on /dev/sda1, and you installed OBRevenge OS onto /dev/sda2, then you will need to know that Ubuntu is installed on /dev/sda1. If you are not sure, you can check what partitions are on your machine and their mount points with the following command in the terminal:
 
-lsblk
+          lsblk
 
 Third, mount the partition that contains the other operating system using the following command:
 
-sudo mount <the partition> /mnt
+          sudo mount <the partition> /mnt
 
 Replace <the partition> with the partition identifier, such as /dev/sda1 in the above example.
 
 Fourth, install os-prober with the following command:
 
-sudo pacman -S ob-prober
+          sudo pacman -S ob-prober
 
 os-prober is a relatively small package and will not take long to install.
 
 Now, you need to generate a new GRUB configuration file. Use the following command.
 
-grub-mkconfig -o /boot/grub/grub.cfg
+          grub-mkconfig -o /boot/grub/grub.cfg
 
 In the output of this command, you should be able to see where os-prober detected your other operating system. You will then need to unmount the partition with the following:
 
-sudo umount -R /mnt
+          sudo umount -R /mnt
 
 Finally, reboot the system and ensure that both operating systems are no available in the GRUB menu. 
 
