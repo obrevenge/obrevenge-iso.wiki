@@ -3,10 +3,12 @@ OBRevenge OS is based on Arch Linux, and Steam does not officially support Arch 
 First, if you are running the 64bit version of OBR, you will need to enable the multilib Arch Linux Repository. This is accomplished by editing the configuration file located at /etc/pacman.conf. This file can be quickly accessed in OBR by right clicking on the desktop, scrolling to the "Advanced" section, and selecting pacman.conf under the "system" menu. If you are running the 32bit version of OBR, you may skip ahead to the section titled "Installation".
 
 There are 2 lines on this file that need to uncommented, and they will be near the bottom of the file. The lines are:
+
           #[multilib]
           #Include = /etc/pacman.d/mirrorlist
 
 Change the lines by removing the # in front of them.
+
           [multilib]
           Include = /etc/pacman.d/mirrorlist
 
