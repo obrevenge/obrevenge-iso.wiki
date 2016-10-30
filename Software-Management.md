@@ -14,19 +14,19 @@ Pacman
 
 The final method of software management is through the command line. OBRevenge uses the Arch Linux package manager pacman. The other tools on this page are simply graphical front ends for pacman, as pacman is how almost all software management is achieved on this system. To install a package using pacman, use the following command where "package name" is the name of the software package that you want to install without the quotes.
 
-sudo pacman -S "package name"
+          sudo pacman -S "package name"
 
 To remove a package use the following command:
 
-sudo pacman -Rns "package name"
+          sudo pacman -Rns "package name"
 
 To refresh the software sources database, use this command:
 
-sudo pacman -Syy
+          sudo pacman -Syy
 
 To perform a full system update, type:
 
-sudo pacman -Syyu
+          sudo pacman -Syyu
 
 For a more complete list of available commands for pacman see the Arch Wiki at:
 https://wiki.archlinux.org/index.php/pacman
