@@ -14,21 +14,26 @@ Change the lines by removing the # in front of them.
 
 Now make sure that you save the file before you close it.
 
-Open a terminal and update the software sources by entering:
+Open a terminal and update the software sources by entering: 
+
           sudo pacman -Syy
 
 Now you will need to install 32bit video and sound drivers for steam. If you have an AMD or Intel graphics card install lib32-mesa-libgl. 
+
           sudo pacman -S lib32-mesa-libgl
 
 If you have an Nvidia graphics card install lib32-nvidia-libgl.
+
           sudo pacman -S lib32-nvidia-libgl
 
 Now you will also need to install packages for audio. These are lib32-alsa-plugins and lib32-curl
+
           sudo pacman -S lib32-alsa-plugins lib32-curl
 
 Installation
 
 Install the steam package with the following command:
+
           sudo  pacman -S steam
 
 There is an excellent article for troubleshooting problems with Steam located at:
