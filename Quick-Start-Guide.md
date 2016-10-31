@@ -28,4 +28,14 @@ PANEL SWITCHER
 
 The top panels can be switched by selecting the panel switcher app in the control panel, or searching for it directly. Simply select and click on the panel that you want to use and it will be changed! The Panel Switcher can also add a dock to your desktop, remove the dock, and set some pre-configured layouts for you. Each panel also has it's own application to manage settings specific to it. These settings can be accessed by right clicking on the XFCE4 panel, the LXPanel, and the Mate Panel. The settings for the Tint2 panel can be located in the applications menu under Tint2 Settings. The dock settings are accessible by clicking on the "Docky" icon in the dock itself. The options for customization are endless!!
 
+BASH SHELL
+
+For those of you who use the terminal for frequent tasks like I do, I have added some useful bash aliases to make some common commands a little quicker. I have listed them below:
+
+          alias pac="sudo pacman -S"
+          alias pacs="sudo pacman -Ss"
+          alias pacu="sudo pacman -Syy"
+          alias update="sudo pacman -Syu"
+
+
 Thank you for giving OBRevnge OS a try! Please Join the Google + Community for news, updates, and discussion about OBRevenge.
