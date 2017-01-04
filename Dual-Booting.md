@@ -1,5 +1,7 @@
 The Calamares Installer is designed to allow for dual boot setups on your machine; however, there have many problems with installing using Calamares during the GRUB install process when os-prober is present. This issue is being investigated; however, Calamares will not identify and add other systems to your GRUB boot menu during the install process. There is a relatively easy way to solve this, however.
 
+**If your system is up to date, then there should be a graphical tool available to assist with this. Select the OBRevenge Grub Configuration Tool from the Control Panel or the menu, and then simply follow the prompts. You can also use the terminal, using the following instructions.**
+
 First, boot into OBRevenge OS and make sure that you are connected to the internet.
 
 Second, open a terminal. You will need to know what partition the other system is installed on. For example, if Ubuntu is installed on /dev/sda1, and you installed OBRevenge OS onto /dev/sda2, then you will need to know that Ubuntu is installed on /dev/sda1. If you are not sure, you can check what partitions are on your machine and their mount points with the following command in the terminal:
